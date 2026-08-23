@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vineyard Media — Content Media Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/icon vector white.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MOUSE GLOW COMPONENT -->
+    <div class="mouse-glow-follower"></div>
+
+    <!-- THEME SELECTION TRIGGER -->
+    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Theme">
+        <span class="mode-icon">☀️</span>
+    </button>
+
+    <!-- HEADER STACK SECTION -->
+    <header class="main-header">
+        <div class="brand-logo">
+            <img class="img-logo theme-logo" src="images/icon vector white.svg" alt="Vineyard Logo">
+        </div>
+        
+        <nav class="nav-links nav-menu" id="navMenu">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    
+        <div class="header-actions">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO DISPLAY MATRIX -->
+    <section class="hero-wrapper">
+        <div class="hero-left-content">
+            <div class="hero-main-title">
+                <h1 class="hero-inline-alignment">
+                    We Craft Media <br> That <br> Cuts Through Noise. <br> Connects People!
+                </h1>
+            </div>
+            <p class="hero-paragraph-lead">
+                Bespoke video, immersive audio, captivating print.
+                <br>We help progressive organisations clarify their creative narrative and translate storytelling into global reach. 
+            </p>
+            <div class="ctas">
+                <button class="hero-cta-button primary-cta" onclick="location.href='contact.html'">Book A Session</button>
+            </div>
+        </div>
+    
+        <div class="hero-right-media">
+            <img src="images/hero image.png" alt="Media Creator" class="hero-profile-img theme-hero">
+        </div>
+    </section>
+
+    <!-- BRAND EDITORIAL STATEMENT -->
+    <section class="brand-pitch-section">
+        <div class="pitch-title-col">
+            <h2>WHAT DOES<br>VINEYARD DO?</h2>
+            <div class="glowing-star">✦</div>
+        </div>
+        <div class="pitch-desc-col">
+            <p>We are a highly specialized media ecosystem producing elite video, audio, and print assets. We merge cinematic mastery with tactical creative direction to craft content that captivates, connects, and outperforms.</p>
+        </div>
+    </section>
+
+    <!-- BANNER GRID -->
+    <section class="hero-studio-banner">
+        <div class="studio-image-frame">
+            <div class="image-gradient-overlay"></div>
+            <span class="image-label-tag">Vineyard Studio, Creative Room 04</span>
+        </div>
+    </section>
+
+    <!-- PERFORMANCE STRIP -->
+    <section class="trust-metrics-strip">
+        <h3>PARTNER WITH OUR<br>PRODUCTION STANDARDS</h3>
+        <div class="metrics-container">
+            <div class="metric-block">
+                <h2>8.2k+</h2>
+                <p>Global Projects Completed</p>
+            </div>
+            <div class="metric-block">
+                <h2>120+</h2>
+                <p>Expert Minds Appointed</p>
+            </div>
+            <div class="metric-block">
+                <h2>97%</h2>
+                <p>Client Retention Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SHIELD GALLERY LAYOUT -->
+    <section class="portfolio-showcase">
+        <div class="showcase-header">
+            <p class="sub-label">VALUABLE PORTFOLIO</p>
+            <h2>Our Featured Work</h2>
+        </div>
+
+        <!-- Populated dynamically via JS state data injection framework -->
+        <div class="symmetrical-portfolio-grid" id="portfolioGridContainer"></div>
+
+        <div class="action-footer-wrapper">
+            <button class="hero-cta-button" onclick="location.href='portfolio.html'">View All Works</button>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES PANEL MAP -->
+    <section class="services-block-matrix">
+        <div class="matrix-info">
+            <h2>OUR CORE<br>SERVICES</h2>
+            <p>Tailored production frameworks engineered for global brands and publishers.</p>
+        </div>
+        <div class="matrix-grid-cards">
+            <div class="service-panel active-highlight">
+                <span class="icon-indicator">✦</span>
+                <h3>Video Production</h3>
+                <p>We produce high-impact commercials, documentaries, and cinematic brand films from script to screen.</p>
+            </div>
+            <div class="service-panel">
+                <span class="icon-indicator">✧</span>
+                <h3>Audio Engineering</h3>
+                <p>High-fidelity sound design, broadcast-ready mixing, and premium podcast network architecture.</p>
+            </div>
+            <div class="service-panel">
+                <span class="icon-indicator">✧</span>
+                <h3>Print & Editorial</h3>
+                <p>Exquisite editorial curation, high-end magazine designs, and premium physical brand assets.</p>
+            </div>
+            <div class="service-panel">
+                <span class="icon-indicator">✧</span>
+                <h3>Media Strategy</h3>
+                <p>Aggressive content distribution systems designed to scale audience retention and organic reach.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TICKER RUNNER -->
+    <div class="infinite-ticker-band">
+        <div class="moving-track">
+            <span>Cinema Production</span> • <span>Audio Architecture</span> • <span>Editorial Print</span> • <span>Creative Direction</span> • <span>Copywriting</span> • <span>Sound Design</span> &nbsp;&nbsp;
+            <span>Cinema Production</span> • <span>Audio Architecture</span> • <span>Editorial Print</span> • <span>Creative Direction</span> • <span>Copywriting</span> • <span>Sound Design</span>
+        </div>
+    </div>
+
+    <!-- STRIP PROCESS NODES -->
+    <section class="process-numeric-strip">
+        <p class="section-tag-centered">OUR PROCESS</p>
+        <div class="process-numbers-grid">
+            <div class="process-node">
+                <div class="node-num">01</div>
+                <h4>Creative Storyboarding</h4>
+                <p>Deep-dive brand discovery, scriptwriting, and visual conceptualization blueprints.</p>
+            </div>
+            <div class="process-node">
+                <div class="node-num">02</div>
+                <h4>High-Fidelity Production</h4>
+                <p>Elite on-set filming, multitrack audio capture, and master layout editing.</p>
+            </div>
+            <div class="process-node">
+                <div class="node-num">03</div>
+                <h4>Mastering & Delivery</h4>
+                <p>Color grading, post-production mixing, and cross-platform publishing execution.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RETAINER MATRICES -->
+    <section class="pricing-matrix">
+        <div class="center-heading">
+            <h2>CHOOSE YOUR PLAN</h2>
+            <p>Transparent retainers and project models built for modern media demands.</p>
+        </div>
+        <div class="pricing-cards-wrapper">
+            <div class="tier-card">
+                <span class="tier-name">Digital Asset Plan</span>
+                <div class="tier-rate">$49</div>
+                <button class="tier-action-btn yellow-theme">Choose Plan</button>
+                <ul class="tier-features-list">
+                    <li>✓ High-Definition Short-Form Video</li>
+                    <li>✓ Studio Audio Mastering</li>
+                    <li>✓ Digital Editorial Templates</li>
+                    <li class="disabled">✗ Premium Matte Print Runs</li>
+                </ul>
+            </div>
+            <div class="tier-card heroic-tier">
+                <span class="tier-name">Premium Campaign</span>
+                <div class="tier-rate">$249</div>
+                <button class="tier-action-btn dark-theme">Choose Plan</button>
+                <ul class="tier-features-list">
+                    <li>✓ Full 4K Cinematic Campaigns</li>
+                    <li>✓ Immersive Spatial Audio Mixed</li>
+                    <li>✓ Custom Editorial Magazine Layout</li>
+                    <li>✓ High-Profile Creative Direction</li>
+                </ul>
+            </div>
+            <div class="tier-card">
+                <span class="tier-name">Enterprise Network</span>
+                <div class="tier-rate">$499</div>
+                <button class="tier-action-btn yellow-theme">Choose Plan</button>
+                <ul class="tier-features-list">
+                    <li>✓ Unlimited Media Output Sprints</li>
+                    <li>✓ Dedicated Multi-Mic Audio Show</li>
+                    <li>✓ Premium Physical Print Curation</li>
+                    <li>✓ 24/7 Priority Production Crew</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- REAL COMMUNICATION CONTACT TERMINAL LAYER -->
+    <section class="contact-terminal">
+        <div class="contact-form-wrapper">
+            <h2>CONTACT US</h2>
+            <p>Have an ambitious production requirement? Let's talk timeline.</p>
+            <p style="margin-top: 5px;">Or call us securely at: <a href="tel:+1234567890" style="color: var(--accent-colour); text-decoration: none; font-weight: 700;">+1 (234) 567-890</a></p>
+            <br>
+            <form class="terminal-form" action="https://api.web3forms.com/submit" method="POST">
+                <!-- Change value to your real free access token from web3forms.com to connect form live -->
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                <div class="input-twin-row">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <textarea name="message" placeholder="Tell us about your video, audio, or print project requirements..." rows="6" required></textarea>
+                <button type="submit" class="form-submit-btn">Send Message</button>
+            </form>
+        </div>
+        <div class="contact-map-wrapper">
+            <div class="dark-editorial-map">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Abuja,NG&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                    frameborder="0" 
+                    scrolling="no" 
+                    marginheight="0" 
+                    marginwidth="0" 
+                    class="live-map-frame">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL PANEL CARDS -->
+    <section class="testimonials-deck">
+        <p class="centered-label">TESTIMONIALS</p>
+        <div class="testimonials-container">
+            <div class="quote-card">
+                <p class="quote-body">"Vineyard delivered a masterclass in visual storytelling. Our campaign engagement metrics improved significantly within six weeks."</p>
+                <div class="quote-author-profile">
+                    <div class="avatar-box"></div>
+                    <div>
+                        <h5>Ray Kelvin</h5>
+                        <span>Director, FinTech Lab</span>
+                    </div>
+                </div>
+            </div>
+            <div class="quote-card">
+                <p class="quote-body">"An exceptional approach to media aesthetics. They don't just record layouts; they craft flawless, premium digital and physical assets."</p>
+                <div class="quote-author-profile">
+                    <div class="avatar-box"></div>
+                    <div>
+                        <h5>Tanya Ross</h5>
+                        <span>VP Architecture, Veloce</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL OUT BANNER INTERACTIVE -->
+    <section class="bottom-billboard-cta">
+        <h2>Innovative Video, Audio &<br>Print Media Solutions</h2>
+        <p>Let's capture the next generation of creative narratives together.</p>
+        <button class="billboard-action-btn" onclick="location.href='contact.html'">Book A Session With Us</button>
+    </section>
+
+    <!-- FOOTER FRAME ARCHITECTURE -->
+    <footer class="terminal-footer">
+        <div class="footer-grid-top">
+            <div class="footer-brand-side">
+                <h3>Vineyard</h3>
+                <p>Premium creative solutions for progressive brands.</p>
+                <p style="margin-top: 10px; font-size: 0.85rem; color: var(--text-secondary-muted);">
+                    Direct: <a href="tel:+1234567890" style="color: inherit; text-decoration: underline;">+1 (234) 567-890</a>
+                </p>
+            </div>
+            <div class="footer-nav-columns">
+                <div class="f-col">
+                    <h6>Studio</h6>
+                    <a href="about.html">About</a>
+                    <a href="portfolio.html">Works</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="f-col">
+                    <h6>Resources</h6>
+                    <a href="#">System Docs</a>
+                    <a href="#">Styleguide</a>
+                    <a href="#">Licensing</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright-bar">
+            <p>© 2026 Vineyard Agency. Built with premium architectural standards.</p>
+        </div>
+    </footer>
+
+    <!-- DYNAMIC LIGHTBOX OVERLAY WINDOW (75% VIEWPORT CONSTRAINTS BOUNDED) -->
+    <div id="portfolioModal" class="portfolio-lightbox-overlay">
+        <div class="lightbox-window">
+            <button class="lightbox-close-btn" id="modalCloseBtn" aria-label="Close Gallery">&times;</button>
+            <div class="lightbox-stage">
+                <button class="nav-arrow prev-arrow" id="modalPrevBtn">&#10094;</button>
+                <div class="lightbox-media-track">
+                    <img id="modalActiveImage" src="" alt="Active Portfolio Media View">
+                </div>
+                <button class="nav-arrow next-arrow" id="modalNextBtn">&#10095;</button>
+            </div>
+            <div class="lightbox-meta-panel">
+                <h3 id="modalProjectTitle">Project Title</h3>
+                <p id="modalProjectDesc">Detailed presentation of the creative execution and media metrics.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECRET ADMINISTRATIVE OVERLAY INTERFACE PANE CONTAINER -->
+    <div id="adminPane" class="admin-control-pane">
+        <h3>Portfolio Content Admin</h3>
+        <select id="adminActionSelect">
+            <option value="add">Add New Project</option>
+            <option value="edit">Edit Existing Project</option>
+        </select>
+        <select id="adminTargetProject" style="display: none;"></select>
+        <input type="text" id="adminTitle" placeholder="Project Title">
+        <input type="text" id="adminSubtitle" placeholder="Subtitle/Tagline">
+        <input type="text" id="adminThumb" placeholder="Thumbnail Image URL">
+        <textarea id="adminImages" placeholder="Carousel Image URLs (separated by commas)" rows="2"></textarea>
+        <textarea id="adminDesc" placeholder="Project Detailed Description" rows="3"></textarea>
+        <div class="admin-btn-group">
+            <button id="adminSaveBtn" class="admin-action-btn admin-save">Save</button>
+            <button id="adminDelBtn" class="admin-action-btn admin-delete" style="display: none;">Delete</button>
+            <button id="adminCloseBtn" class="admin-action-btn admin-close">Close</button>
+        </div>
+    </div>
+
+    <!-- GLOBAL COMPONENT MANAGEMENT SCRIPT ARCHITECTURE -->
+    <script src="app.js"></script>
+</body>
+</html>
